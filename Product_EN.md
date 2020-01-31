@@ -1,1 +1,1 @@
-product_en
+[中文](https://github.com/patty-kuo/WIKI_test/wiki/Product)  |  [English](https://github.com/patty-kuo/WIKI_test/wiki/Product_EN)  
