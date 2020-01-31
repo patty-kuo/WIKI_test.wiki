@@ -5,71 +5,54 @@
 
 
 
-# [旺凌科技](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)
 
-[深圳旺凌科技有限公司 (Opulinks Technology)](https://opulinks.com/zh/) 成立于2016年，是一家专业从事物联网WIFI/BLE双模芯片的研发、设计并提供整套解决方案的高新技术企业。旺凌科技设计的OPL1000芯片是一种嵌入式多标准 2.4 ghz 无线连接解决方案。它将 Wi-Fi 和蓝牙智能集成到一个单一的 SoC 中, 使物联网系统能够更轻松地进行互连设计并连接到云,并具有更高的灵活性。专为需要低功耗的新兴物联网产品应用而设计, 从零开始。它提供了业界最低的功耗、最高的性能、轻松的连接、可扩展的网络和最低的系统成本。
+## 入门指南 (Getting started)
 
+* [DEVKIT电路板入门使用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-DEVKIT-getting-start-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-DEVKIT-getting-start-guide_ENG.pdf) 
+* [SDK 开发入门指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-getting-start-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-SDK-getting-start-guide_ENG.pdf) 
 
-# 发展历程
+## SDK 开发说明文档
+* [SDK 开发应用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-Development-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-SDK-Development-guide_ENG.pdf) 
 
-* 2015.04 - 在美国南加州Irvan组织射频和通信系统研发团队
-* 2015.07 - 在台湾注册成立 NetlinkC
-* 2016.12 - 注册成立 Opulinks,并在上海建立分公司
-* 2017.08 - 在深圳注册成立Opulinks深圳分公司
+## WIFI/BLE模块API说明
+* [WIFI / BLE 模块API 调用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 
-# 主要产品
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/OPL1000_picture.png)
-* [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
+## IOP 互联互通性测试报告
+* [WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
+* [蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
 
-# 公司亮点
-* 极大性能，兼具超低功耗、多模运行、主控特点
-* 应用广泛，市场大
-* 价格低，具有市场竞争优势
-* 自主研发，精准的研发路线，难以复制
+## 外设类应用
+* [PWM端口配置和应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
+* [AT和调试串口切换方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-UART-Switch-Command.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-AT-UART-Switch-Command_ENG.pdf) 
 
-# 应用市场
-![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
-推动物联网无线连接融合，整合物联网碎片化市场  
-
-# 联系我们  
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)  
-**上海旺凌科技有限公司**
-* 电话:  +86 21 60758958 
-* 邮箱:  sales@opulinks.com  
-* 地址: 上海市静安区华山路328号御华山28楼  
-**深圳旺凌科技有限公司**
-* 电话： +86 13424309702  
-* 地址：深圳市南山区朗山路19号源政创业大厦A栋807
-  
-![Netlink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Netlink.PNG)  
-**网联通讯股份有限公司**
-* 电话:  +886-3-6682869
-* 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
-  
-![Spatiallink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Spatiallink.PNG)  
-**Spatiallink Corporation**
-* 电话:  +886-3-6682869
-* 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
-  
-![location](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/location.PNG)
-
-# 更多
-* wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
-* OPL1000芯片数据手册：https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf 
-* 硬件参考设计介绍：https://github.com/Opulinks-Tech/OPL1000-HDK
-* 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
-* 文档资料下载：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
-* 微信公众号：
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
+## 工具使用说明文档
+* [OPL1000固件打包和下载工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-patch-download-tool-user-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
+* [OPL1000管脚复用配置工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-pinmux-tool-user-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-pinmux-tool-user-guide_ENG.pdf) 
 
 
-# SDK和参考设计仓库
-* [A2 SDK Github](https://github.com/Opulinks-Tech/OPL1000A2-SDK.git)
-* [AWS cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT.git)
-* [Coolkit cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS.git)
-* [Ali cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT.git)
-* [Ali cloud light Github](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT.git)
-  
-   
+## 省电应用和功耗测量文档
+* [应用于省电的自适应DTIM解决方案](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Adaptive-DTIM-Solution-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Adaptive-DTIM-Solution-Guide_ENG.pdf) 
+* [OPL1000功耗测量方法指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Power-Consumption-Measurement-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Power-Consumption-Measurement-Guide_ENG.pdf) 
+* [OPL1000省电特性和应用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Power-Saving-Introduction.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Power-Saving-Introduction_ENG.pdf) 
 
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+## 射频测试文档
+* [OPL1000射频性能测试方法说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-RF-Testing-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-RF-Testing-Guide_ENG.pdf) 
+
+## AT命令介绍和应用文档
+* [AT指令和应用举例说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-instruction-set-and-examples.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-AT-instruction-set-and-examples_ENG.pdf) 
+
+## 参考设计和应用说明文档
+* [OPL1000透传应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
+
+## Flash管理说明文档
+* [Flash配置和使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf)  
+
+## 其他应用说明文档
+
+* [蓝牙配网应用设计说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLEWIFI-Application-Dev-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf) 
+* [基于OPL1000的物联网应用框架说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-IOT-Application-Framework-User-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
+* [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-system-initialization-brief-introduction.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
+* [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
+
+
+[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
