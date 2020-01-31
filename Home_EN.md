@@ -27,7 +27,7 @@ OPL1000 is an embedded multi-standards 2.4GHz wireless connectivity solution. It
 * Technical and  Management Team worked at Broadcom with extensive experience in wireless communication
 
 # Market
-![Key_Selling_Point_EN ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
+![Key_Selling_Point_EN ](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point_EN.PNG)
 To integrate fragmented requirements in IoT market Creating more application scenarios 
 
 # Contact  
