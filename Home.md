@@ -1,3 +1,5 @@
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)    
+  
 
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/patty-kuo/WIKI_test/wiki)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/demo%26ref_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/demo)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents)  [![download_button](https://github.com/patty-kuo/WIKI_test/blob/master/download_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/download)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product)    
 
@@ -29,7 +31,7 @@
 推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们  
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)  
+
 **上海旺凌科技有限公司**
 * 电话:  +86 21 60758958 
 * 邮箱:  sales@opulinks.com  
@@ -38,13 +40,11 @@
 **深圳旺凌科技有限公司**
 * 电话： +86 13424309702  
 * 地址：深圳市南山区朗山路19号源政创业大厦A栋807
-  
-![Netlink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Netlink.PNG)  
+    
 **网联通讯股份有限公司**
 * 电话:  +886-3-6682869
 * 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
-  
-![Spatiallink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Spatiallink.PNG)  
+   
 **Spatiallink Corporation**
 * 电话:  +886-3-6682869
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
