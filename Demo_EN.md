@@ -66,4 +66,7 @@
  > 酷宅云
  * [基于酷宅云HTTPS协议的传感器类参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
  * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/prj_src) 
- * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)  
+ * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)
+
+
+[Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN) | [Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download_EN) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_EN)   
