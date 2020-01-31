@@ -2,3 +2,70 @@
 [中文](https://github.com/patty-kuo/WIKI_test/wiki)  |  [English](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  
 
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/demo_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/demo_EN)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doc_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents_EN)  [![download_button](https://github.com/patty-kuo/WIKI_test/blob/master/download_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/download_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_en1.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product_EN)    
+
+
+# Opulinks
+
+OPL1000 is an embedded multi-standards 2.4GHz wireless connectivity solution. It integrates Wi-Fi and Bluetooth Smart into one single SoC to make IoT system interconnect design and connect to the cloud much easier with more flexibility. designed from scratch targeting exclusively for emerging IoT product applications where low power is demanded. It delivers industry lowest power consumption, highest performance, hassles free connectivity, scalable network, and lowest system cost.
+
+
+# Milestones 
+
+* 2015.04 - Founded in 2015 by industry experts from world renowned wireless communication companies in Irvine, U.S.
+* 2015.07 - NetlinkC incorporated in Taiwan
+* 2016.12 - Opulinks incorporated in ShangHai，China
+* 2017.08 - Opulinks incorporated in ShenZhen，China
+
+# Main Product
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000.jpg)
+* [OPL1000 WIFI/BLE multiple wireless standards in the system](https://opulinks.com/zh/products/)  
+
+# Main Competition
+* High performance with low power/  Multimode / MCU
+* Widely application/ Primary market
+* Cost down with high market competitive advantage
+* Technical and  Management Team worked at Broadcom with extensive experience in wireless communication
+
+# Market
+![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
+To integrate fragmented requirements in IoT market Creating more application scenarios 
+
+# Contact  
+
+**Shenzhen Opulinks Technology Ltd. Shanghai Branch**
+* Tel.:  +86 21 60758958 
+* email:  sales@opulinks.com  
+* Address: F 28, No. 328, Huashan Rd, Shanghai, P.R. China  
+
+**Shenzhen Opulinks Technology Ltd.**
+* Tel.： +86 13424309702  
+* Address：No. 807, Building A, Yuanzheng Venture Building, No. 19 Langshan Road, Nanshan District, Shenzhen
+    
+**Netlink Communication Corp.**
+* Tel.:  +886-3-6682869
+* Address: 9F.-1, ,No.168, Sec. 2, Fuxing 3rd Rd., Zhubei City, Hsinchu County 302, Taiwan, R.O.C. (PLAZA 6+))
+   
+**Spatiallink Corporation**
+* Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
+  
+
+# More
+* wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
+* OPL1000 DataSheet-nonNDA version：https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf 
+* Hardware Design Reference：https://github.com/Opulinks-Tech/OPL1000-HDK
+* Hardware Module：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
+* Documents：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
+* WeChat Official Accounts：
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
+
+
+# SDK Design Reference
+* [A2 SDK Github](https://github.com/Opulinks-Tech/OPL1000A2-SDK.git)
+* [AWS cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT.git)
+* [Coolkit cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS.git)
+* [Ali cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT.git)
+* [Ali cloud light Github](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT.git)
+  
+   
+
+[Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN) | [Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download_EN) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_EN) 
