@@ -44,29 +44,29 @@
  * [[Doc] OPL1000 TCP Client Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client/OPL1000-Demo-tcp-client-guide_ENG.pdf) 
   
  
-## 基于OPL1000 连接云端的物联网产品参考设计
-> AWS云
- * [基于AWS云MQTT协议的传感器产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
- * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/prj_src) 
- * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-AWS-cloud-guide.pdf)  
- * [AWS设备私有密钥申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-aws-key-app-tool-guide.pdf)
+## OPL1000 IoT Product Connect Cloud Reference Design
+> AWS Cloud
+ * [Sensor Device Reference Code with MQTT](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
+ * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/prj_src) 
+ * [[Doc] Application Guide](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-AWS-cloud-guide.pdf)  
+ * [[Doc] AWS user Guide](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-aws-key-app-tool-guide.pdf)
 
-> Ali云_传感器
- * [基于Ali云MQTT协议的传感器产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
- * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/prj_src) 
- * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-Ali-cloud-guide.pdf)  
- * [Ali云设备五元组码申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000_ali_key&app_create_guide.pdf)
+> Ali_Sensor Device
+ * [Sensor Device Reference Code with MQTT](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
+ * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/prj_src) 
+ * [[Doc] Application Guide](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-Ali-cloud-guide.pdf)  
+ * [[Doc] ALi user Guide](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000_ali_key&app_create_guide.pdf)
 
-> Ali云_智能灯
- * [基于Ali云MQTT协议的智能灯产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
- * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/prj_src) 
- * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-light-control-Ali-cloud-guide.pdf)  
- * [Ali云设备五元组码申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000_ali_key&app_create_guide.pdf)
+> Ali_Light Control
+ * [Sensor Device Reference Code with MQTT](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
+ * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/prj_src) 
+ * [[Doc] Application Guide](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-light-control-Ali-cloud-guide.pdf)  
+ * [[Doc] ALi user Guide](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000_ali_key&app_create_guide.pdf)
 
- > 酷宅云
- * [基于酷宅云HTTPS协议的传感器类参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
- * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/prj_src) 
- * [应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)
+ > Coolkit
+ * [Sensor Device Reference Code with HTTPS](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
+ * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/prj_src) 
+ * [[Doc] Application Guide](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)
 
 
 [Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN) | [Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download_EN) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_EN)   
