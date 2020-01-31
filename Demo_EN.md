@@ -3,20 +3,20 @@
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/demo_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/demo_EN)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doc_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents_EN)  [![download_button](https://github.com/patty-kuo/WIKI_test/blob/master/download_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/download_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_en1.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product_EN)    
 
 
-## OPL1000 SDK示例工程演示
->  OPL1000蓝牙配网
- * [OPL1000蓝牙配网工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
- * [OPL1000蓝牙配网工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
- * [OPL1000蓝牙配网操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
- * [[下载] OPL1000蓝牙配网Andriod应用程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
- * [[下载] OPL1000蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
- * [[下载] OPL1000蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
- * [[下载] OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
+## OPL1000 SDK demo&ref
+>  OPL1000 BLE config AP
+ * [OPL1000 BLE_config_AP demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
+ * [OPL1000 BLE_config_AP source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
+ * [[Doc] OPL1000 BLE setup network user guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
+ * [[Download] OPL1000 BLE config AP by Andriod apk](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
+ * [[Download] OPL1000 BLE config AP use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
+ * [[Download] OPL1000 BLE config AP use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
+ * [[Download] OPL1000 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
 
-> OPL1000电流测量
- * [OPL1000电流测量工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
- * [OPL1000电流测量工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
- * [OPL1000电流测量操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
+> OPL1000 Current Measure
+ * [OPL1000 Current Measure Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
+ * [OPL1000 Current Measure Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
+ * [[Doc] OPL1000 Current Measure Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
  > OPL1000扩展M3 RAM空间
  * [OPL1000扩展M3 RAM空间工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM)
  * [OPL1000扩展M3 RAM空间工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM/src) 
