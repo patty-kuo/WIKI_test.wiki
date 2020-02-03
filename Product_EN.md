@@ -21,6 +21,7 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * Automatic beacon scanning and discovery  
 * Built-in TCP/IP stack  
 * Integrated dual power amplifiers: low (-2 dBm), high (+10 dBm)  
+<span style="color:red;">
 <font color="#dd0000">浅红色文字：</font><br /> 
  
 
