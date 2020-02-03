@@ -51,7 +51,7 @@
 * [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf) 
 * [IOT-Application-Framework-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
 * [System-initialization](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
-* [[CH] OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
+* [[CH] MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
   
 
 ----------------------------------------------------------------------------------------
