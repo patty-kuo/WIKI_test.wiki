@@ -32,4 +32,4 @@
 
 
 
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [產品](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) | [软件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK) | [硬件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo) | [工具下载](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools)
