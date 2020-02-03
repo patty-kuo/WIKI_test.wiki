@@ -14,10 +14,10 @@
 ## SDK Development
 * [SDK-Development-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-SDK-Development-guide_ENG.pdf) 
 
-## WIFI/BLE API guide
+## WIFI/BLE API
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 
-## IOP BLE/WIFI Interoperability List
+## IOP
 * [ [CH] WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
 * [ [CH] 蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
 
