@@ -4,9 +4,10 @@
 
 
 
-## OPL1000 模块方案
- * [OPL1000 模块参考设计](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-
+## OPL1000 HDK模块方案
+ * [OPL1000 模块参考设计_了解更多](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+  
+  
 **模块組合表**
 
 | **HDK 版本**         | **V1**                                                       | **V11**                                                      | **V13**              |
