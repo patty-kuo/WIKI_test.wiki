@@ -29,7 +29,10 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * All GATT-based profiles supported  
 * Built-in BLE stack  
 * 0 to 10 dBm transmit output power  
-* -93 dBm receive sensitivity  
+* -93 dBm receive sensitivity   
+
+_**◼ Memories**_
+_*** Embedded 8Mbit SPI Flash  **_
 
 ◼ HW Crypto Engine  
 * AES-128/256 bits Encryption  
