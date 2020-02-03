@@ -5,7 +5,7 @@
 
 | **连结**                                           | **适用**              | 
 | ---------------------------------------------------| ---------------------|
-| https://github.com/Opulinks-Tech/OPL1000A2-SDK     |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.PNG) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.PNG) |
+| https://github.com/Opulinks-Tech/OPL1000A2-SDK     |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
 
 
 
