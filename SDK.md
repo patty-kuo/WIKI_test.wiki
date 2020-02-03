@@ -6,10 +6,8 @@
 | **连结**                                           | **适用**              | 
 | ---------------------------------------------------| ---------------------|
 | https://github.com/Opulinks-Tech/OPL1000A2-SDK     |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+  
 
-
-
-https://github.com/Opulinks-Tech/OPL1000A2-SDK
 
 ----------------------------------------------------------------------------------
 [主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [產品](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) | [软件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK) | [硬件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo) | [工具下载](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools)
