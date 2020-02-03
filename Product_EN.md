@@ -22,6 +22,7 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * Built-in TCP/IP stack  
 * Integrated dual power amplifiers: low (-2 dBm), high (+10 dBm)  
 <span style="color:red;">
+<span style="color:red;">这是比font标签更好的方式。可以试试。</span>
 <font color="#dd0000">浅红色文字：</font><br /> 
  
 
