@@ -5,12 +5,13 @@
 
 
 ## 芯片簡介 
-The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC CFR47 Part 15 (US), and ARIB STD-T66 (Japan).
+The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC CFR47 Part 15 (US), and ARIB STD-T66 (Japan).  
+
 ◼ Processors  
 ⚫ ARM®Cortex®-M3 Application Processor  
 ⚫ ARM®Cortex®-M0 Link Controller  
 
-◼ Wi-Fi
+◼ Wi-Fi  
 ⚫ 802.11b up to 11Mbps  
 ⚫ Supports STA mode  
 ⚫ WPA/WPA2 security supported  
