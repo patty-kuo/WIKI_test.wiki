@@ -20,8 +20,11 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * WPA/WPA2 security supported  
 * Automatic beacon scanning and discovery  
 * Built-in TCP/IP stack  
-* Integrated dual power amplifiers: low (-2 dBm), high (+10 dBm) †
-        † Optional internal T/R switch by-pass mode available to increase to +12dBm  
+* Integrated dual power amplifiers: low (-2 dBm), high (+10 dBm)  
+<font color="#dd0000">浅红色文字：</font><br /> 
+ 
+
+        <font color="#dd0000">†† Optional internal T/R switch by-pass mode available to increase to +12dBm：</font>   
 
 ◼ Bluetooth Smart  
 * Compliant with Bluetooth 5.0 BLE specifications with 2Mbps rate capability  
