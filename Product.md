@@ -4,7 +4,17 @@
   
 [【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200_en)  
   
-  
+ ## 芯片簡介 
+    - Wi-Fi 11b 至11Mbps
+    - BT 5.0 le + 2Mbps 数据速率 
+    - 出色的射频性能 
+    - 超低功耗 
+    - 双 ARM 核心 M0/m3 
+    - 广泛的外围设备 
+    - 集成 PMU 
+    - 完整的硬件安全加密引擎 
+    - 直流模拟输入 
+ 
 
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)  
  [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
