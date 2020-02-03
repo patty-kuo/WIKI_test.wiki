@@ -59,14 +59,7 @@ To integrate fragmented requirements in IoT market Creating more application sce
 * WeChat Official Accounts：
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
 
-
-# SDK Design Reference
-* [A2 SDK Github](https://github.com/Opulinks-Tech/OPL1000A2-SDK.git)
-* [AWS cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT.git)
-* [Coolkit cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS.git)
-* [Ali cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT.git)
-* [Ali cloud light Github](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT.git)
   
    
 
-[Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+[Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) | [SDK](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK) | [HDK](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo) | [Tools](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools)
