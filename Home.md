@@ -1,7 +1,9 @@
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)    
 [中文](https://github.com/patty-kuo/WIKI_test/wiki)  |  [English](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  
 
-[![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/patty-kuo/WIKI_test/wiki)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/demo%26ref_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/demo)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents)  [![download_button](https://github.com/patty-kuo/WIKI_test/blob/master/download_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/download)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product)    
+[![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/patty-kuo/WIKI_test/wiki)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/HDK)
+
+[![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/demo%26ref_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/demo)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents)  [![download_button](https://github.com/patty-kuo/WIKI_test/blob/master/download_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/download)      
 
 
 # 旺凌科技
@@ -17,7 +19,7 @@
 * 2017.08 - 在深圳注册成立Opulinks深圳分公司
 
 # 主要产品
-![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000.jpg)
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
 * [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
 
 # 公司亮点
