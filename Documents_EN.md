@@ -18,8 +18,8 @@
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 
 ## IOP BLE/WIFI Interoperability List
-* [ [CH]WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
-* [ [CH]蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
+* [ [CH] WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
+* [ [CH] 蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
 
 ## Peripheral Application
 * [[CH] PWM端口配置和应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
