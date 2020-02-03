@@ -18,7 +18,7 @@ OPL1000 is an embedded multi-standards 2.4GHz wireless connectivity solution. It
 * 2017.08 - Opulinks incorporated in ShenZhen，China
 
 # Main Product
-![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000.jpg)
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
 * [OPL1000 WIFI/BLE multiple wireless standards in the system](https://opulinks.com/products/)  
 
 # Main Competition
