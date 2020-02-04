@@ -24,13 +24,6 @@
 * [D3FP -> Modeul with Flash](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
 * [D3FV -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
 * [D366F_V11_F -> Modeul with Flash, and Antenna](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
-* [D366FV_V11_F -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
+* [D366FV_V11_F -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)  
 
-
-## Produce and Design
-* [Ali Cloud with MQTT_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
-* [Ali Cloud with MQTT_ Light Control Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
-* [AWS Cloud with MQTT_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
-* [Coolkit Cloud with HTTPS_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
-  
 ---
