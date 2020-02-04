@@ -16,22 +16,22 @@
 | -------------------- | ----------- | ----------- | ------------------|
 | **Compatibility**    | **ESP32**   | **ESP8266** | **ESP8266**       |
 | **Performance**      | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366FV_V13.rar)** |
-| **最佳功耗与成本版** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (无天线版本)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |
+| **Low Power Consumption** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (without Antenna)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |
 
 
-## 其他版本
-* [D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
-* [D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
-* [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
-* [D366F_V11_F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
-* [D366FV_V11_F-模块带外置FLASH 以及天线, 并带外置的 LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
+## Other Version
+* [D3F -> Modeul with Flash, and Antenna](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
+* [D3FP -> Modeul with Flash](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
+* [D3FV -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
+* [D366F_V11_F -> Modeul with Flash, and Antenna](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
+* [D366FV_V11_F -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
 
 
-## 产品和参考设计
-* [基于MQTT协议连接Ali 云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
-* [基于MQTT协议连接Ali 云的智能灯](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
-* [基于MQTT协议连接AWS 云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
-* [基于HTTPS协议连接酷宅云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
+## Produce and Design
+* [Ali Cloud with MQTT_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
+* [Ali Cloud with MQTT_ Light Control Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
+* [AWS Cloud with MQTT_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
+* [Coolkit Cloud with HTTPS_ Sensor Device Reference Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
   
 ----------------------------------------------------------------------------------------
 [Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_en) | [Prodoct](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_en) | [SDK](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK_en) | [HDK](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_en) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_en) | [Reference_Demo](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo_en) | [Tools](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools_en)
