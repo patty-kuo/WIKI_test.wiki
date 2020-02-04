@@ -6,7 +6,7 @@
   
   
 
-## Getting Started
+## Getting Start Guide
 
 * [DEVKIT-getting-start-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-DEVKIT-getting-start-guide_ENG.pdf) 
 * [SDK-getting-start-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-SDK-getting-start-guide_ENG.pdf) 
@@ -17,7 +17,7 @@
 ## WIFI/BLE API
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 
-## IOP
+## IOP Report
 * [ [CH] WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
 * [ [CH] 蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
 
@@ -38,7 +38,7 @@
 ## RF Testing
 * [RF-Testing-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-RF-Testing-Guide_ENG.pdf) 
 
-## AT Instruction
+## AT Instructions
 * [AT-instruction-set-and-examples](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-AT-instruction-set-and-examples_ENG.pdf) 
 
 ## Transparent Transmission 
