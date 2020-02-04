@@ -24,11 +24,4 @@
 * [D366F_V11_F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
 * [D366FV_V11_F-模块带外置FLASH 以及天线, 并带外置的 LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
 
-
-## 产品和参考设计
-* [基于MQTT协议连接Ali 云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
-* [基于MQTT协议连接Ali 云的智能灯](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
-* [基于MQTT协议连接AWS 云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
-* [基于HTTPS协议连接酷宅云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
-
 ---
