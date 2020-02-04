@@ -15,7 +15,7 @@
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
-## OPL1000 Multi-Dowmload Tool
+## OPL1000 Multi-Download Tool
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide.pdf) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_win10.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_winxp.exe) 
