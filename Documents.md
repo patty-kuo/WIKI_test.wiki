@@ -4,8 +4,7 @@
 
 
 
-## 入门指南 (Getting started)
-
+## 入门指南  
 * [DEVKIT电路板入门使用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-DEVKIT-getting-start-guide.pdf)  
 * [SDK 开发入门指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-getting-start-guide.pdf) 
 
@@ -52,6 +51,4 @@
 * [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-system-initialization-brief-introduction.pdf)  
 * [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
 
-
-----------------------------------------------------------------------------------
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [產品](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) | [软件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK) | [硬件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo) | [工具下载](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools)
+---
