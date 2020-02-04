@@ -6,16 +6,16 @@
 
   
 
-## OPL1000 DEVKIT Design Driver Reference 
+## OPL1000 DEVKIT Driver  
  * [CH340 Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CH340_Windows_Drivers) 
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
-## OPL1000 Patch Download and Tool Download
+## OPL1000 Download Tool  
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
-## OPL1000 Multiple device Dowmload Tool
+## OPL1000 Multi-Dowmload Tool
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide.pdf) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_win10.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_winxp.exe) 
