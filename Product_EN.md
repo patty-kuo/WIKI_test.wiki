@@ -18,8 +18,8 @@
     - DC analog inputs 
  
 
-![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)  
-:point_right:[Web introduction](https://opulinks.com/products/)  
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
+:point_right:[Web Page](https://opulinks.com/products/)  
 
 
 -------------------------------------------------------------------------------------
