@@ -31,6 +31,4 @@
 * [基于MQTT协议连接AWS 云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
 * [基于HTTPS协议连接酷宅云的传感器](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
 
-
-----------------------------------------------------------------------------------
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home) | [產品](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) | [软件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK) | [硬件开发包](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Reference_demo) | [工具下载](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Tools)
+---
