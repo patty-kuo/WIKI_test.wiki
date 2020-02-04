@@ -18,7 +18,7 @@
 > OPL1000 Current Measure
  * [OPL1000 Current Measure Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
  * [OPL1000 Current Measure Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
- * [[Doc] OPL1000 Current Measure Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
  > OPL1000 Expand M3 RAM
  * [OPL1000 Expand M3 RAM Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM)
  * [OPL1000 Expand M3 RAM Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM/src) 
@@ -28,22 +28,22 @@
 > OPL1000 Iperf Measurement
  * [OPL1000 Iperf Measurement Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf)
  * [OPL1000 Iperf Measurement source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/iperf) 
- * [[Doc] OPL1000 Iperf Measurement User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide_ENG.pdf) 
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide_ENG.pdf) 
 
-> OPL1000局域网MQTT
+> MQTT
  * [OPL1000 MQTT Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT)
  * [OPL1000 MQTT Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/protocols/mqtt) 
- * [[Doc] OPL1000 MQTT Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT/OPL1000-Demo-MQTT-guide_ENG.pdf)  
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT/OPL1000-Demo-MQTT-guide_ENG.pdf)  
 
 > OPL1000 OTA WIFI
  * [OPL1000 OTA WIFI Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI)
  * [OPL1000 OTA WIFI Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/ota_wifi) 
- * [[Doc] OPL1000 OTA WIFI Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI/OPL1000-Demo-ota-wifi-guide_ENG.pdf) 
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI/OPL1000-Demo-ota-wifi-guide_ENG.pdf) 
 
 > OPL1000 TCP Client
  * [OPL1000 TCP Client Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client)
  * [OPL1000 TCP Client Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
- * [[Doc] OPL1000 TCP Client Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client/OPL1000-Demo-tcp-client-guide_ENG.pdf) 
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client/OPL1000-Demo-tcp-client-guide_ENG.pdf) 
   
  
 ## OPL1000 IoT Product Connect Cloud Reference Design
