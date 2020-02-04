@@ -49,8 +49,8 @@
 > AWS云
  * [基于AWS云MQTT协议的传感器产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
  * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/prj_src) 
- * [[文檔]应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-AWS-cloud-guide.pdf)  
- * [[文檔]AWS设备私有密钥申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-aws-key-app-tool-guide.pdf)
+ * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-AWS-cloud-guide.pdf)  
+ * [[文檔] AWS设备私有密钥申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-aws-key-app-tool-guide.pdf)
 
 > Ali云_传感器
  * [基于Ali云MQTT协议的传感器产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT)
