@@ -46,7 +46,7 @@
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client/OPL1000-Demo-tcp-client-guide_ENG.pdf) 
   
  
-## Cloud Application References Design
+## Cloud Application Reference Design  
 > AWS Cloud
  * [Sensor Device Reference Code with MQTT](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
  * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/prj_src) 
