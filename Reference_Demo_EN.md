@@ -5,7 +5,7 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/tools_EN)    
 
 
-## OPL1000 SDK demo&ref
+## OPL1000 Series Demo & Reference Design
 >  OPL1000 BLE config AP
  * [OPL1000 BLE_config_AP demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
  * [OPL1000 BLE_config_AP source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
@@ -46,7 +46,7 @@
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client/OPL1000-Demo-tcp-client-guide_ENG.pdf) 
   
  
-## OPL1000 IoT Product Connect Cloud Reference Design
+## Cloud Application References Design
 > AWS Cloud
  * [Sensor Device Reference Code with MQTT](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT)
  * [Source Code](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/prj_src) 
