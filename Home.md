@@ -57,5 +57,7 @@
 * 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
 * 文档资料下载：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
 * 微信公众号：
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
---- 
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg) 
+  
+📺 [产品视频演示](https://opulinks.com/zh/showcase/)  
+--
