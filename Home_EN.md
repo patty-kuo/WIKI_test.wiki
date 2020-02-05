@@ -46,7 +46,8 @@ To integrate fragmented requirements in IoT market Creating more application sce
 * Tel.:  +886-3-6682869
 * Address: 9F.-1, ,No.168, Sec. 2, Fuxing 3rd Rd., Zhubei City, Hsinchu County 302, Taiwan, R.O.C. (PLAZA 6+))
    
-**Spatiallink Corporation**
+**Spatiallink Corporation**  
+* Tel.:  1949735396  
 * Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
   
 
