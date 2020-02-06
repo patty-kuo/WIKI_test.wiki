@@ -22,7 +22,7 @@
 
 ---
 ## 其他版本  
-|其他版本  | 適用  |
+| 其他版本  | 适用  |
 |-------------|--------------|  
 |[D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)   |  
 |[D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)     |  
