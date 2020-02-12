@@ -15,8 +15,8 @@
 * [WIFI / BLE 模块API 调用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 
 ## IOP 互联互通性测试报告
-* [WIFI AP 互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
-* [蓝牙手机互联互通测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
+* [WIFI联通性测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
+* [BLE联通性测试报告](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
 
 ## 外设类应用
 * [PWM端口配置和应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
@@ -39,7 +39,7 @@
 * [AT指令和应用举例说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-instruction-set-and-examples.pdf)  
 
 ## 参考设计和应用说明文档
-* [OPL1000透传应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
+* [OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
 
 ## Flash管理说明文档
 * [Flash配置和使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf)  
