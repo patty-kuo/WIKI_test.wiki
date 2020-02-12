@@ -18,7 +18,7 @@
 > OPL1000 Current Measure
  * [OPL1000 Current Measure Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
  * [OPL1000 Current Measure Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
- * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
+ * [[Doc_CH] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
  > OPL1000 Expand M3 RAM
  * [OPL1000 Expand M3 RAM Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM)
  * [OPL1000 Expand M3 RAM Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM/src) 
