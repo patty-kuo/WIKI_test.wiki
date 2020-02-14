@@ -6,7 +6,7 @@
 
 ## OPL1000系列 HDK模块方案
  * [OPL1000 模块参考设计 [了解更多]](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-  
+ * [[文檔] OPL1000 HDK開發指南] 
   
 ## OPL1000 模块組合表
 
