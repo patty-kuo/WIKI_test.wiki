@@ -38,7 +38,7 @@
 ## AT命令介绍和应用文档
 * [AT指令和应用举例说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-instruction-set-and-examples.pdf)  
 
-## 参考设计和应用说明文档
+## 透传说明文档
 * [OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
 
 ## Flash管理说明文档
