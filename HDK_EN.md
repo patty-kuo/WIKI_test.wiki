@@ -7,7 +7,7 @@
   
 
 # OPL1000 Series HDK Module  
- * [[Doc_CN] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.pdf)  
+ * [[Doc] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20_ENG.pdf)  
   
 ## OPL1000 Overview
 
