@@ -28,19 +28,19 @@
  * [[下载] OPL1000扩展M3 RAM空间工程专用固件下载工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/Expand_M3_RAM/download_RELEASE.exe) 
 
 > OPL1000基于iperf测量WIFI带宽  
-\- 演示如何使用opl1000內部iperf函數評估WIFI通信帶寬
+\- 演示如何使用OPL1000内部iperf函数评估WIFI通信带宽
  * [OPL1000基于iperf测量WIFI带宽演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf)
  * [OPL1000基于iperf测量WIFI带宽工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/iperf) 
  * [[文檔] iperf网络性能测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide.pdf) 
 
 > OPL1000局域网MQTT  
-\- 演示如何在局域網（LAN）中建立專用MQTT服務。
+\- 演示如何在局域网（LAN）中建立专用MQTT服务
  * [OPL1000局域网MQTT应用演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT)
  * [OPL1000局域网MQTT工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/protocols/mqtt) 
  * [[文檔] OPL1000局域网MQTT应用操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT/OPL1000-Demo-MQTT-guide.pdf)  
 
 > OPL1000 通过局域网WIFI空中升级固件  
-\- 演示如何在PC上設置TCP服務器並通過WIFI路徑完成OTA
+\- 演示如何在PC上设置TCP服务器并透过WIFI完成OTA
  * [OPL1000 通过局域网WIFI空中升级固件工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI)
  * [OPL1000通过局域网WIFI空中升级固件工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/ota_wifi) 
  * [[文檔] OPL1000通过局域网WIFI空中升级固件操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI/OPL1000-Demo-ota-wifi-guide.pdf)  
