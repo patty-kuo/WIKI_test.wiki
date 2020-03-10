@@ -42,13 +42,18 @@
 * [AT-instruction-set-and-examples](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-AT-instruction-set-and-examples_ENG.pdf) 
 
 ## Transparent Transmission 
-* [[ZH] OPL1000透传应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
+* [[ZH] OPL1000透传应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf)  
+* [[ZH] Ali-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.pdf)
+* [[ZH] aws-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG0-07-1.pdf)  
 
 ## Flash
-* [[ZH] Flash配置和使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf)  
+* [[ZH] Flash配置和使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf) 
+
+##BLEWIFI 
+* [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf)  
+* [[ZH] tcp-client-blewifi-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-tcp-client-blewifi-guide_UG1-08-1.pdf)   
 
 ## Others
-* [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf) 
 * [IOT-Application-Framework-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
 * [System-initialization](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
 * [[ZH] MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
