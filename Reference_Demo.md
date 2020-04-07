@@ -5,7 +5,7 @@
 
 
 ## OPL1000蓝牙配网  
-**演示如何利用手机APP来控制OPL1000，经由蓝芽完整的连接WIFI AP**
+> 演示如何利用手机APP来控制OPL1000，经由蓝芽完整的连接WIFI AP
  * [OPL1000蓝牙配网工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
  * [OPL1000蓝牙配网工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
  * [[文檔] OPL1000蓝牙配网操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf)   
