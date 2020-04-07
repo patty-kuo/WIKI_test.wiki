@@ -34,11 +34,6 @@ To integrate fragmented requirements in IoT market Creating more application sce
 
 # Contact  
 
-**Shenzhen Opulinks Technology Ltd. Shanghai Branch**
-* Tel.:  +86 21 60758958 
-* email:  sales@opulinks.com  
-* Address: F 28, No. 328, Huashan Rd, Shanghai, P.R. China  
-
 **Shenzhen Opulinks Technology Ltd.**
 * Tel.： +86 13424309702  
 * Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China
