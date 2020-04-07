@@ -34,7 +34,7 @@
  * [OPL1000局域网MQTT工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/protocols/mqtt) 
  * [[文檔] OPL1000局域网MQTT应用操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT/OPL1000-Demo-MQTT-guide.pdf)  
 
-**OPL1000 通过局域网WIFI空中升级固件 ** 
+**OPL1000 通过局域网WIFI空中升级固件** 
 > 演示如何在PC上设置TCP服务器并透过WIFI完成OTA
  * [OPL1000 通过局域网WIFI空中升级固件工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/OTA_WIFI)
  * [OPL1000通过局域网WIFI空中升级固件工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/ota_wifi) 
