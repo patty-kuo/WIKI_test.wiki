@@ -11,7 +11,7 @@
   
     
 
-## OPL1000 Series Demo & Reference Design
+## OPL1000 Series Demo 
 > OPL1000 Current Measure
  * [OPL1000 Current Measure Demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
  * [OPL1000 Current Measure Source Code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
