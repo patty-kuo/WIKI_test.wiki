@@ -5,7 +5,7 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/tools_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/patty-kuo/WIKI_test/wiki/Solution_EN)  
   
 
-| **链接**                                           | **适用**              | 
+| **Link**                                           | **Application**              | 
 | ---------------------------------------------------| ---------------------|
 | https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
 
