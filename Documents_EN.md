@@ -52,6 +52,6 @@
 * [IOT-Application-Framework-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
 * [System-initialization](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
 * [[ZH] WIFI-BLE-MAC-Address-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
-  
+* [[ZH] Add-GATT-Service-User-Guid](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/Add-GATT-Service-User-Guide_UG1-14-01.pdf)
 
 ---
