@@ -19,6 +19,7 @@
 ## OPL1200 Overview
 | **HDK Version**         |  🔜  **TBD**     | 
 | -------------------- | --------------------- |  
+| **Link**             |**[OPL1200A2](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/OPL1200A2.rar)**|
   
 ---  
 ## Other Version
