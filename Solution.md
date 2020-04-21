@@ -21,7 +21,7 @@
   
 ---
 :soon:     
-* TCP/IP Client(TBD)  
-* Ali透傳(TBD)    
-* AWS透傳(TBD)    
-* Websocket(TBD)    
+* TCP/IP Client (TBD)  
+* Ali透傳 (TBD)    
+* AWS透傳 (TBD)    
+* Websocket (TBD)    
