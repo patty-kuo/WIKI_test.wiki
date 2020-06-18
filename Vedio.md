@@ -3,8 +3,8 @@
   
 # 藍芽配網 :satellite:   
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
-| -------------- |  
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/opl1000.PNG)](https://opulinks.com/zh/showcase/) |
+| :--------------: |  
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000.PNG)](https://opulinks.com/zh/showcase/) |
 | **特色:** OPL1000它將 Wi-Fi 和藍牙智慧集成到一個單一的 SoC 中，使 IoT 系統互連設計更輕鬆，以更大的靈活性連接到雲端|
 | **其他運用:** 智能鎖、智能秤、燈、開關、醫療、WIFI定位...等，遠端控制及定位功能| 
 | **功能描述:** APP透過藍芽與OPL1000配對成功，並藉由OPL1000 WIFI搜尋附近並列舉出AP，供使用者自行選擇欲配對的路由器。以上描述行為則稱之"藍芽配網"。解決藍芽監控的距離問題|  
@@ -13,7 +13,7 @@
   
 # 類別: _感應器_ :door:
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
-| -------------- | 
+| :--------------: | 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://opulinks.com/zh/showcase/) |   
 | **特色:** 雙向控制|  
 | **云方案:** 支援阿里云、易微联|
@@ -26,7 +26,7 @@
   
 # 類別: _燈_ :bulb:
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
-| -------------- |  
+| :--------------: |  
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](https://opulinks.com/zh/showcase/) |  
 | **特色:** 手機wifi+藍芽遙控器| 
 | **云方案:** 支援阿里云| 
