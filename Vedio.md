@@ -35,7 +35,7 @@
 ---  
   
 # 類別: _醫療_ :hospital:  
-| 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio")  [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp.PNG)](https://opulinks.com/zh/showcase/)|  
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp.PNG)](https://opulinks.com/zh/showcase/) 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |  
 | -------------- | 
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp.PNG)](https://opulinks.com/zh/showcase/) |
 | **特色:** 體積小、不間斷測溫、遠程監控|  
