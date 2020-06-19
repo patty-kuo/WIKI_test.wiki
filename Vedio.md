@@ -40,7 +40,7 @@
 # 類別: _醫療_ :hospital:  
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |  
 | :--------------: | 
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp.PNG)](https://opulinks.com/zh/showcase/ "vedio") |
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](https://opulinks.com/zh/showcase/ "vedio") |
 | **特色:** 體積小、不間斷測溫、遠程監控|  
 | **云方案:** 支援阿里云、亞馬遜云| 
 | **待機使用時間:** 溫度上報頻率15秒，CR2032 可連續使用 25 天。| 
