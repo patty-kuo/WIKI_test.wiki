@@ -15,10 +15,10 @@
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
 | :--------------: | 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://opulinks.com/zh/showcase/ "vedio") |   
-| **特色:** 雙向控制|  
+| **特色:** 輕巧、操作簡單、及時通知|  
 | **云方案:** 支援阿里云、易微联|
 | **此類別其他運用:** 溫溼度採集 |   
-| **功能描述:** |  
+| **功能描述:** 手機與門磁配對成功後，門磁的開與關，手機皆可立即顯示。門磁可放在門、窗戶、櫃子，讓使用者不在家中，依然能隨時掌控家中的狀況，有無人闖入|  
 | **影片展示客戶:** 松諾| 
 | **影片展示產品:** 門磁|
 | **影片使用APP:** 易微联|   
