@@ -2,7 +2,7 @@
 
   
 # 藍芽配網 :satellite:   
-| 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
+| 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- |  
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://opulinks.com/zh/showcase/ "vedio") |
 | **特色:** 遠端控制及定位功能，使 IoT 系統互連設計更輕鬆，以更大的靈活性連接到雲端|
@@ -12,7 +12,7 @@
 ---  
   
 # 類別: _感應器_ :door:
-| 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
+| 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- | 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://opulinks.com/zh/showcase/ "vedio") |   
 | **特色:** 低功耗、輕巧、操作簡單、及時通知|  
@@ -26,7 +26,7 @@
 ---  
   
 # 類別: _燈_ :bulb:
-| 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |
+| 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- |  
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](https://opulinks.com/zh/showcase/ "vedio") |  
 | **特色:** 手機wifi+藍芽遙控器| 
@@ -39,7 +39,7 @@
 ---  
   
 # 類別: _醫療_ :hospital:  
-| 📺  [视频演示](https://opulinks.com/zh/showcase/ "vedio") |  
+| 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |  
 | :-------------- | 
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](https://opulinks.com/zh/showcase/ "vedio") |
 | **特色:** 低功耗、體積小、不間斷測溫、遠程監控|  
