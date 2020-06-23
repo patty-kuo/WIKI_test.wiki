@@ -5,7 +5,7 @@
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- |  
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://opulinks.com/zh/showcase/ "vedio") |
-| **特色:** 操作簡單、免學習 |
+| **特色:** 配網操作簡單、免學習 |
 | **功能描述:** 藍芽快速將物聯網連上WIFI|  
 | **影片使用APP:** 云智能| 
 ---  
@@ -14,10 +14,10 @@
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- | 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://opulinks.com/zh/showcase/ "vedio") |   
-| **特色:** 低功耗、低成本、操作簡單、常待機|  
+| **特色:** 低功耗、低成本、配網操作簡單、常待機|  
 | **云方案:** 支援阿里云、酷宅|  
 | **使用週期:** 每天100次開+100次關，能使用約6個月|    
-| **功能描述:** 手機與門磁配對成功後，門磁的開與關，手機皆可立即顯示|  
+| **功能描述:** 手機可立即顯示門磁的狀態|  
 | **影片展示客戶:** 松諾| 
 | **影片展示產品:** 門磁|
 | **影片使用APP:** 易微联|   
@@ -27,7 +27,7 @@
 | 📺  [视频演示](https://opulinks.com/zh/showcase/ "video") |
 | :-------------- |  
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](https://opulinks.com/zh/showcase/ "vedio") |  
-| **特色:** 成本低、操作簡單、配網快、雙向控制| 
+| **特色:** 成本低、配網快、配網操作簡單、雙向控制| 
 | **云方案:** 支援阿里云| 
 | **功能描述:** 可利用手機控制開關、閃爍、變色、律動...等變化|  
 | **影片展示客戶:** 阿里| 
