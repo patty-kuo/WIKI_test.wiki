@@ -4,7 +4,7 @@
 # 藍芽配網 :satellite:    
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/BLEWIFI_Trim.mp4 "vedio")|
 | -------------- |    
-| 📺  [视频演示](http://118.31.62.158/git/media/BLEWIFI_Trim.mp4 "video") | 
+| 📺  [视频演示](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
 | **特色:** 配網操作簡單、免學習 |
 | **功能描述:** 藍芽快速將物聯網連上WIFI              |  
 | **影片使用APP:** 云智能| 
@@ -13,7 +13,7 @@
 # 類別: _感應器_ :door:  
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/sensor.mp4 "vedio") |
 | -------------- | 
-| 📺  [视频演示](http://118.31.62.158/git/media/sensor.mp4 "video") |   
+| 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
 | **特色:** 低功耗、低成本、配網操作簡單、WiFi長時間連接|  
 | **云方案:** 支援阿里云、酷宅|  
 | **使用週期:** 每天100次開+100次關，能使用約6個月|    
@@ -38,7 +38,7 @@
 # 類別: _醫療_ :hospital:  
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp.mp4 "vedio") |   
 | -------------- | 
-| 📺  [视频演示](http://118.31.62.158/git/media/temp.mp4 "video") | 
+| 📺  [视频演示](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
 | **特色:** 低功耗、低成本、體積小、雙向控制、WiFi長時間連接、可搭配云方案及後台管理|  
 | **云方案:** 支援阿里云、亞馬遜云、私有云| 
 | **使用週期:** 溫度上報頻率20秒，CR2032 可連續使用 25 天。| 
