@@ -1,51 +1,51 @@
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/patty-kuo/WIKI_test/wiki)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/SDK)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/HDK)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents)  [![sol_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol.png)](https://github.com/patty-kuo/WIKI_test/wiki/Solution)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_button.png)](https://github.com/patty-kuo/WIKI_test/wiki/reference_demo)  [![tool_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/tools) 
 
   
-# 藍芽配網 :satellite:    
+# 蓝芽配网
+ :satellite:    
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
 | -------------- |    
 | 📺  [视频演示](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **特色:** 真雙模優勢、WIFI 配網開發快速、操作簡單、免學習 |
-| **功能描述:** 藍芽快速將物聯網連上WIFI              |  
-| **影片使用APP:** 云智能| 
+| **特色:** 真双模优势、WIFI 配网开发快速、操作简单、免学习 |
+| **功能描述:** 蓝芽快速将物联网连上WIFI              |  
+| **影片使用APP:** 云智能|  
 ---  
   
-# 類別: _感應器_ 
-### 產品名稱: 門磁  :door: 
+# 类别: _传感器_ 
+### 产品名称: 门磁  :door: 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
-| **特色:** 低功耗、低成本、配網操作簡單、WiFi長時間連接|  
-| **云方案:** 目前客戶產品支持阿里云、酷宅|  
-| **長連接待機平均功耗:** 130uA|
-| **使用週期:** 每天100次開+100次關，能使用約6個月|    
-| **功能描述:** 手機可立即顯示門磁的狀態|  
-| **影片展示客戶:** 松諾| 
+| **特色:** 低功耗、低成本、配网操作简单、WiFi长时间连接|  
+| **云方案:** 目前客户产品支持阿里云、酷宅|  
+| **长连接待机平均功耗:** 130uA|
+| **使用周期:** 每天100次开+100次关，能使用约6个月|    
+| **功能描述:** 手机可立即显示门磁的状态|  
+| **影片展示客户:** 松诺| 
 | **影片使用APP:** 易微联|   
 ---  
   
-# 類別: _燈_   
-### 產品名稱: 球泡燈  :bulb: 
+# 类别: _灯_   
+### 产品名称: 球泡灯  :bulb: 
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "vedio") | 
 | -------------- |  
 | 📺  [视频演示](http://118.31.62.158/git/media/light.mp4 "video") | 
-| **特色:** 成本低、配網快、配網操作簡單、雙向控制| 
-| **云方案:** 目前客戶產品支持阿里云| 
-| **功能描述:** 可利用手機控制開關、閃爍、變色、律動...等變化|  
-| **影片展示客戶:** 阿里| 
+| **特色:** 成本低、配网快、配网操作简单、双向控制| 
+| **云方案:** 目前客户产品支持阿里云| 
+| **功能描述:** 可利用手机控制开关、闪烁、变色、律动...等变化|  
+| **影片展示客户:** 阿里| 
 | **影片使用APP:** 云智能| 
 ---  
   
-# 類別: _醫療_   
-### 產品名稱: WIFI 溫度貼片  :hospital:
+# 类别: _医疗_   
+### 产品名称: WIFI 温度贴片  :hospital:
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "vedio") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **特色:** 低功耗、低成本、體積小、雙向控制、WiFi長時間連接、可搭配云方案及後台管理|  
-| **云方案:** 目前客戶產品支持阿里云、亞馬遜云、私有云| 
-| **使用週期:** 溫度上報頻率20秒，CR2032 可連續使用 25 天。| 
-| **功能描述:** 及時上報溫度，可透過手機同時監測多個裝置|   
-| **影片展示客戶:** 羅碁|   
-| **影片使用APP:** 健康管理|    
-  
+| **特色:** 低功耗、低成本、体积小、双向控制、WiFi长时间连接、可搭配云方案及后台管理|  
+| **云方案:** 目前客户产品支持阿里云、亚马逊云、私有云| 
+| **使用周期:** 温度上报频率20秒，CR2032 可连续使用 25 天。| 
+| **功能描述:** 及时上报温度，可透过手机同时监测多个装置|   
+| **影片展示客户:** 罗碁|   
+| **影片使用APP:** 健康管理|     
 ---   
