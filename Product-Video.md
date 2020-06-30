@@ -5,7 +5,7 @@
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
 | -------------- |    
 | 📺  [视频演示](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **特色:** 配網操作簡單、免學習 |
+| **特色:** 真雙模優勢、WIFI 配網開發快速、操作簡單、免學習 |
 | **功能描述:** 藍芽快速將物聯網連上WIFI              |  
 | **影片使用APP:** 云智能| 
 ---  
@@ -16,6 +16,7 @@
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
 | **特色:** 低功耗、低成本、配網操作簡單、WiFi長時間連接|  
 | **云方案:** 支援阿里云、酷宅|  
+| ** 長連接待機平均功耗:** 130uA|
 | **使用週期:** 每天100次開+100次關，能使用約6個月|    
 | **功能描述:** 手機可立即顯示門磁的狀態|  
 | **影片展示客戶:** 松諾| 
