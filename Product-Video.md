@@ -10,7 +10,8 @@
 | **影片使用APP:** 云智能| 
 ---  
   
-# 類別: _感應器_ :door:  
+# 類別: _感應器_ 
+### 產品名稱: 門磁  :door: 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
