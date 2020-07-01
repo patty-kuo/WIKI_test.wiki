@@ -2,7 +2,7 @@
 
   
 # 蓝芽配网 :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video")|
 | -------------- |    
 | 📺  [视频演示](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
 | **特色:** 真双模优势、WIFI 配网开发快速、操作简单、免学习 |
@@ -12,7 +12,7 @@
   
 # 类别: _传感器_ 
 ### 产品名称: WIFI 门磁  :door: 
-| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
+| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
 | **特色:** 低功耗、低成本、配网操作简单、WiFi长时间连接|  
