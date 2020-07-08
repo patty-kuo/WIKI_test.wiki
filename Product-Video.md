@@ -50,13 +50,12 @@
 ---   
   
 # 类别: _其它_ 
-### 产品名称: ePage 电子纸 
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") |   
+### 产品名称: ePage 电子日历 
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
 | -------------- | 
-| 📺  [视频演示](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **特色:** 免下載任何APP|  
-| **云方案:** 目前客户产品支持阿里云、亚马逊云、私有云| 
-| **使用周期:** 温度上报频率20秒，CR2032 可连续使用 25 天。| 
-| **功能描述:** 及时上报温度，可透过手机同时监测多个装置|   
-| **影片展示客户:** 星閱|   
-| **影片使用小程序:** 星閱云墨|  
+| 📺  [视频演示](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
+| **特色:** 配网快、配网操作简单、免下載任何APP|  
+| **云方案:** 目前客户产品支持私有云| 
+| **功能描述:** 手机直接上传图片，显示于电子立牌中|   
+| **影片展示客户:** 星阅|   
+| **影片使用小程序:** WeChat小程序: 星閱云墨|  
