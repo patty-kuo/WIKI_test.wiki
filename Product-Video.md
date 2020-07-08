@@ -51,11 +51,11 @@
   
 # 类别: _其它_ 
 ### 产品名称: ePage 电子日历 
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
+| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/ePage1.png)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
 | **特色:** 配网快、配网操作简单、免下載任何APP|  
 | **云方案:** 目前客户产品支持私有云| 
 | **功能描述:** 手机直接上传图片，显示于电子立牌中|   
 | **影片展示客户:** 星阅|   
-| **影片使用小程序:** WeChat小程序: 星閱云墨|  
+| **影片使用小程序:** WeChat小程序 星阅云墨|  
