@@ -51,7 +51,7 @@
   
 # 类别: _其它_ 
 ### 产品名称: ePage 电子日历 
-| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/ePage1.png)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
+| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/epage.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
 | **特色:** 配网快、配网操作简单、免下載任何APP|  
