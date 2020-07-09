@@ -66,8 +66,8 @@
 | [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
-| **特色:** 配网快、配网操作简单、免下載任何APP|  
+| **特色:** 配网快、配网操作简单、长时间稳定连接|  
 | **云方案:** 目前客户产品支持阿里云、私有云| 
 | **功能描述:** |   
-| **影片展示客户:** |   
-| **影片使用小程序:** WeChat小程序 星阅云墨|  
+| **影片展示客户:** 品网|   
+| **影片使用APP:** |  
