@@ -73,11 +73,11 @@
 
   
 ### 产品名称: HID 
-| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
+| [![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [~视频演示~](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
-| **特色:** 靠近自动联机；远离自动断线、白名单内一上电即连接|  
+| **特色:** 靠近自动联机；远离自动断线、白名单内一上电立即连接|  
 | **云方案:** | 
-| **功能描述:** 类似钥匙的概念，靠近则自动解锁；远离则自动上锁|   
-| **影片展示客户:** 品网|   
-| **影片使用APP:** |  
+| **功能描述:** 类似钥匙的概念，当人离开摩托车一定距离(10米左右)，摩托车会自动加锁 ;当人（带着手机）靠近后解锁|   
+| **影片展示客户:** |   
+| **影片使用APP:** 云车智行|  
