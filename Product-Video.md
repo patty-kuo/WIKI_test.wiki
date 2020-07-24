@@ -62,9 +62,9 @@
   
   
 ### 产品名称: 小网关 
-| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
+| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/gateway2.mp4 "video") |   
 | -------------- | 
-| 📺  [~视频演示~](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
+| 📺  [~视频演示~](http://118.31.62.158/git/media/gateway2.mp4 "video") | 
 | **特色:** 配网快、配网操作简单、撷取蓝芽广播有用信息|  
 | **云方案:** 目前客户产品支持阿里云、私有云| 
 | **功能描述:** 透过小网关撷取温湿度计广播温出湿度信息，传送至云端，APP再从云端抓取数值显示出来|   
