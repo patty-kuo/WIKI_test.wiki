@@ -59,7 +59,7 @@
 | **功能描述:** 手机直接上传图片，显示于电子立牌中|   
 | **影片展示客户:** 星阅|   
 | **影片使用小程序:** WeChat小程序 星阅云墨|  
-  
+---    
   
 ### 产品名称: 小网关 
 | [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/gateway2.mp4 "video") |   
@@ -70,7 +70,7 @@
 | **功能描述:** 透过小网关撷取温湿度计广播温出湿度信息，传送至云端，APP再从云端抓取数值显示出来|   
 | **影片展示客户:** 品网|   
 | **影片使用APP:** 云智能|  
-
+---  
   
 ### 产品名称: HID 
 | [![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG)](http://118.31.62.158/git/media/HID_subtitle.mp4 "video") |   
@@ -81,3 +81,4 @@
 | **功能描述:** 类似钥匙的概念，当人离开摩托车一定距离，摩托车会自动加锁 ;当人（带着手机）靠近后解锁|   
 | **影片展示客户:** |   
 | **影片使用APP:** 云车智行|  
+---
