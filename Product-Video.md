@@ -72,7 +72,7 @@
 ---  
   
 ### 产品名称: HID 
-| [![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG)] |   
+| ![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG) |   
 | -------------- |  
 | **特色:** 靠近自动联机；远离自动断线、白名单内一上电立即连接|  
 | **云方案:** 目前客户产品支持私有云| 
